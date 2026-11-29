@@ -5,9 +5,9 @@
     "asset-broker-mcp",
     "stromy-format"
   ],
-  "generated_at": "2026-10-29T17:40:47Z",
-  "parent_sha": "656f25d429b4393800a3e2a6750f80d420294153",
+  "generated_at": "2026-11-29T05:19:28Z",
+  "parent_sha": "eb362159e049798d35728f2af71b6f0b98d1c083",
   "repo": "stromy-org/amaris-plugin",
   "schema": 1,
-  "seq": 2
+  "seq": 3
 }
