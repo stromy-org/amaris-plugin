@@ -20,6 +20,6 @@ mcp_servers:
     url: https://asset-broker-mcp.redbeach-6781a121.northeurope.azurecontainerapps.io/mcp
 plugin_name: Amaris Consulting Deliverables
 plugin_slug: amaris-consulting
-provider_targets: openai,codex,claude,cursor,copilot,vscode,kiro,gemini
+provider_targets: openai,codex,claude,cursor,copilot,vscode,kiro
 repo_slug: amaris-consulting-plugin
 version: 0.1.0
