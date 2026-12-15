@@ -23,7 +23,6 @@ targets:
 - copilot
 - vscode
 - kiro
-- gemini
 portable_capabilities:
   plugin-workflows:
     summary: Workflows authored for this plugin and shipped inside it
