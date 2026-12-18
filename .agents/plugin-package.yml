@@ -23,6 +23,7 @@ targets:
 - copilot
 - vscode
 - kiro
+- antigravity
 portable_capabilities:
   plugin-workflows:
     summary: Workflows authored for this plugin and shipped inside it
