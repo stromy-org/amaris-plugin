@@ -8,7 +8,7 @@ schema_version: 1
 identity:
   name: amaris-consulting
   display_name: Amaris Consulting
-  version: 0.3.62
+  version: 0.3.65
   description: Plugin for Amaris Consulting branded deliverables, brand tools, and strategic deliverable
     planning
   author:
@@ -43,18 +43,19 @@ portable_capabilities:
       brand
     skills:
     - format-prepare-document
-    - format-html-hd
     - format-pptx
     - format-docx
     - format-pdf
-    - format-pdf-hd
     - format-xlsx
     - format-diagram
     - format-chart
     - format-motion
-    - format-video-hd
     - format-guide
     - format-i18n
+    - format-html-slide-deck
+    - format-branded-pdf
+    - format-explainer-video
+    - format-project-record
     mcp_servers:
     - stromy-format
 skills:
@@ -63,20 +64,21 @@ skills:
   - asset-editor
   - asset-feedback
   - format-prepare-document
-  - format-html-hd
   - format-pptx
   - format-docx
   - format-pdf
-  - format-pdf-hd
   - format-xlsx
   - format-diagram
   - format-chart
   - format-motion
-  - format-video-hd
   - format-guide
   - format-i18n
   - asset-guide
   - asset-workspace-setup
+  - format-html-slide-deck
+  - format-branded-pdf
+  - format-explainer-video
+  - format-project-record
   provider_extras:
   - skill: format-workspace-cowork
     providers:
@@ -84,12 +86,6 @@ skills:
     capability: cowork-workspace
     reason: Co-edits SharePoint workspace artifacts through workspace-scoped tools that exist only in
       a Cowork workspace session.
-  - skill: format-workspace-memory
-    providers:
-    - claude
-    capability: cowork-workspace
-    reason: Reads and writes the client's SharePoint workspace record through workspace-scoped tools that
-      exist only in a Cowork workspace session.
 marketplace:
   name: amaris-marketplace
   repository: https://github.com/stromy-org/amaris-marketplace
