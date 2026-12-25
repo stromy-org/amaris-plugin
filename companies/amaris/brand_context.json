@@ -790,6 +790,95 @@
           }
         }
       }
+    },
+    "typography": {
+      "smallTitle": {
+        "face": "label",
+        "case": "uppercase",
+        "tracking": "0.2em",
+        "marker": "blush accent tick (#EBC4B4)",
+        "usage": "eyebrows/kickers above headings, section overlines, footer rail — the brand-specific alternative to a generic mono eyebrow"
+      }
+    },
+    "compositionAxes": {
+      "axes": {
+        "canvas": [
+          "light-gradient",
+          "dark-navy"
+        ],
+        "ambientTreatment": [
+          "ring",
+          "wash",
+          "both",
+          "none"
+        ],
+        "ambientCount": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "accentMode": [
+          "rotate",
+          "paired",
+          "monochrome-tonal",
+          "neutral"
+        ],
+        "structure": [
+          "single",
+          "2-up",
+          "3-up",
+          "4-up",
+          "asymmetric-split",
+          "row-stack",
+          "axis",
+          "comparison"
+        ],
+        "surfacePolarity": [
+          "light-on-light",
+          "inverted-block",
+          "mixed-pair"
+        ],
+        "emphasis": [
+          "none",
+          "phrase-bar",
+          "statement",
+          "watermark"
+        ],
+        "density": [
+          "airy",
+          "regular",
+          "dense"
+        ]
+      },
+      "budget": {
+        "ambientCirclesPerSurface": [
+          0,
+          5
+        ],
+        "distinctAccentsPerSurface": [
+          1,
+          4
+        ],
+        "maxPhraseBarsPerSurface": 1,
+        "maxStatementsPerSurface": 1,
+        "maxInvertedRegionsPerSurface": 1,
+        "deckRules": [
+          "no two consecutive content surfaces take the same `structure` value",
+          "the accent rotation advances across surfaces so item colour reads as sequence",
+          "at most ~1 in 5 content surfaces uses inverted-block or statement — they are punctuation"
+        ]
+      },
+      "defaults": {
+        "canvas": "light-gradient",
+        "ambientTreatment": "both",
+        "ambientCount": 2,
+        "accentMode": "rotate",
+        "surfacePolarity": "light-on-light",
+        "emphasis": "none"
+      }
     }
   },
   "surfaceExpression": {
@@ -1424,6 +1513,6 @@
       "photo"
     ],
     "images_count": 0,
-    "sha256": "eca02f8ddbb80e25c5cfefd1cdc223d99c16ff58cacb9b26ca62cf9a9cd76ae4"
+    "sha256": "3e670e02dfc1b7a9c787addc2a887135e650a159b8676d36d88ea52ffbaed8a3"
   }
 }
