@@ -1076,6 +1076,7 @@
     },
     "accentDevice": "none",
     "motif": {
+      "prominence": "accent",
       "id": "circle-field",
       "asset": "assets/svg/circle-field.svg"
     },
@@ -1423,6 +1424,6 @@
       "photo"
     ],
     "images_count": 0,
-    "sha256": "0b725945b31fc8f2b71bea0bc0cd3ddd9ac03d44dc484a6788563273922407de"
+    "sha256": "eca02f8ddbb80e25c5cfefd1cdc223d99c16ff58cacb9b26ca62cf9a9cd76ae4"
   }
 }
