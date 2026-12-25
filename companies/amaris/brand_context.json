@@ -275,6 +275,15 @@
       "circle-field",
       "circle-field-dark"
     ],
+    "authoredMotifs": [
+      "circle-field",
+      "keyline-hairline",
+      "accent-cap",
+      "phrase-bar",
+      "ghost-wordmark",
+      "--motif-keyline-weight",
+      "--circle-opacity-large"
+    ],
     "visual_grammar": {
       "motifs": {
         "status": "approved",
@@ -1414,6 +1423,6 @@
       "photo"
     ],
     "images_count": 0,
-    "sha256": "7f3c09ca14ffe380e8d465b1ff15c94f6d3fbeadd0bc371a9e28b7177cd4ffa7"
+    "sha256": "0b725945b31fc8f2b71bea0bc0cd3ddd9ac03d44dc484a6788563273922407de"
   }
 }
