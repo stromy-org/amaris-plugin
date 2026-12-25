@@ -285,3 +285,18 @@
   --imagery-mode:          slots;     /* spot | watermark | medallion | visual-block */
   --spot-min-height:       2.7in;
 }
+
+/* style tokens: generated from style_profile by brand_compile.py, never edited here */
+:root {
+  --style-radius-sm: 1px;
+  --style-radius-md: 2px;
+  --style-radius-lg: 4px;
+  --style-rule-weight: 1px;
+  --style-rule-style: solid;
+  --style-space-step: 12px;
+  --style-type-scale: 1.2;
+  --style-heading-weight: 700;
+  --style-heading-case: none;
+  --style-heading-tracking: 0em;
+  --style-shadow: none;
+}
