@@ -13,8 +13,6 @@
     "tagline": "Make it happen, together.",
     "campaignTagline": "Your stepping stone.",
     "domain": "amaris.com",
-    "twitter": "@amaris",
-    "parent": "Mantu",
     "essence": "A partner that turns ambition into concrete outcomes — grounded in human expertise, global reach, and a collaborative spirit that makes complex growth achievable.",
     "positioning": "Independent global technology and management consulting subsidiary of Mantu, positioned between generalist system integrators and niche boutiques: broad enough to serve across industries and geographies, focused enough to embed real expertise at every engagement.",
     "personalityTraits": [
@@ -360,10 +358,6 @@
       "notes": "Light layouts (white to #FBF5F2 gradient) carry every content surface; dark #002060 layouts carry cover, dividers and closing. The theme font is Century Gothic (licensed, client-held); Jost is the embeddable substitute for server-side renders. Layout and composition stay with the authoring model (presentation-grammar.md)."
     },
     "aspectRatio": "16:9",
-    "slideSizeIn": [
-      13.333,
-      7.5
-    ],
     "slideMargin": "42pt",
     "titleMargin": "42pt",
     "contentMargin": "42pt",
@@ -458,8 +452,7 @@
     "weights": [
       400,
       700
-    ],
-    "photography": "none"
+    ]
   },
   "pptxAssets": {
     "gradients": {

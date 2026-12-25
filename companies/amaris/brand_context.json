@@ -3,7 +3,7 @@
   "schemaVersion": 1,
   "version": "1.0",
   "generatedFrom": {
-    "charterSha": "052bab494e6732aa3b958065f5877dd97a824c0f1755ccacdd4187bde794a204",
+    "charterSha": "fa91d5d30e152d18a55ae3a407274b1053a9b926d4e3c9b87ff5e6602adbcbd6",
     "compiler": "1.0"
   },
   "tier": "producer",
@@ -969,10 +969,6 @@
   },
   "formatting": {
     "aspectRatio": "16:9",
-    "slideSizeIn": [
-      13.333,
-      7.5
-    ],
     "slideMargin": "42pt",
     "titleMargin": "42pt",
     "contentMargin": "42pt",
@@ -1067,8 +1063,7 @@
     "weights": [
       400,
       700
-    ],
-    "photography": "none"
+    ]
   },
   "document": {
     "template": {
@@ -1513,6 +1508,6 @@
       "photo"
     ],
     "images_count": 0,
-    "sha256": "3e670e02dfc1b7a9c787addc2a887135e650a159b8676d36d88ea52ffbaed8a3"
+    "sha256": "82dea257d347ff0b615305c81a23e6d26daa50ce85a21e5214288054dd587f7a"
   }
 }
