@@ -1,0 +1,32 @@
+{
+  "display_name": "Amaris Consulting",
+  "colors": {
+    "primary": "#272674",
+    "accent": "#4182ff",
+    "ink": "#494951",
+    "surface": "#ffffff",
+    "muted": "#6c757d"
+  },
+  "fonts": {
+    "heading": {
+      "family": "Century Gothic",
+      "fallback": "Questrial, Futura, sans-serif"
+    },
+    "body": {
+      "family": "Century Gothic",
+      "fallback": "Questrial, Futura, sans-serif"
+    }
+  },
+  "logo": {
+    "light": {
+      "sha256": "0c5ac5db16c2e7e2061290c1b328b842f6b2c62e42c6780252bc3294d854babd",
+      "format": "svg"
+    },
+    "dark": {
+      "sha256": "6905c8cb175089a0e24b2ba8c09bcfb5e6dcf0960106e68ddba9b84e0c0de3cc",
+      "format": "svg"
+    }
+  },
+  "radius": 2,
+  "accentDevice": "none"
+}
