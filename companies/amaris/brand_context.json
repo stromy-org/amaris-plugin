@@ -1143,7 +1143,8 @@
     },
     "rule": {
       "weight": 1,
-      "style": "solid"
+      "style": "solid",
+      "color": "#27267424"
     },
     "spacing": {
       "step": 12
@@ -1508,6 +1509,6 @@
       "photo"
     ],
     "images_count": 0,
-    "sha256": "82dea257d347ff0b615305c81a23e6d26daa50ce85a21e5214288054dd587f7a"
+    "sha256": "8cfcde1c431e4e6ce26ab97e0fe7e2f3e5b4b4dbb5bdb2a59e6a351054e7b1a0"
   }
 }
